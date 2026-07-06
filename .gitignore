@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+coverage/
+.turbo/
+.vite/
+*.db
+*.db-journal
+paylance-api/prisma/dev.db
+paylance-contracts/target/

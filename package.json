@@ -1,0 +1,24 @@
+{
+  "name": "paylance",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source freelance invoicing + escrow, settled in USDC on Stellar.",
+  "license": "MIT",
+  "packageManager": "pnpm@9.12.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "pnpm run --parallel dev:api dev:web",
+    "dev:api": "pnpm --filter paylance-api dev",
+    "dev:web": "pnpm --filter paylance-web dev",
+    "build": "pnpm --filter paylance-api build && pnpm --filter paylance-web build",
+    "typecheck": "pnpm -r typecheck",
+    "db:push": "pnpm --filter paylance-api db:push",
+    "db:studio": "pnpm --filter paylance-api db:studio",
+    "contracts:test": "cd paylance-contracts && cargo test"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
