@@ -2,8 +2,7 @@
 
 **Open-source freelance invoicing + escrow, settled in USDC on Stellar.**
 
-Freelancers create invoices; clients pay into a Soroban escrow; funds release when work is accepted — or refund if not. Built for the Stellar ecosystem and structured for [GrantFox](https://grantfox.xyz) contributor campaigns.
-
+Freelancers create invoices; clients pay into a Soroban escrow; funds release when work is accepted — or refund if not. Built for the Stellar ecosystem.
 ## Monorepo
 
 | Directory | Stack | Purpose |
